@@ -1,0 +1,85 @@
+---
+sidebar: sidebar 
+permalink: reference-new.html 
+keywords: 'what"s new, new, features, release notes, enhancements' 
+summary: Cloud Volumes ONTAP 9.18.1 包括一项新的增强功能。 
+---
+= Cloud Volumes ONTAP 9.18.1 中的新增功能
+:hardbreaks:
+:allow-uri-read: 
+:nofooter: 
+:icons: font
+:linkattrs: 
+:imagesdir: ./media/
+
+
+[role="lead"]
+您现在可以部署和升级到 Cloud Volumes ONTAP 9.18.1。您可以在 Console 中查看此版本的基本版本以及可用于部署和升级的最新补丁版本。
+
+要了解最新版本的 NetApp Console 中引入的 Cloud Volumes ONTAP 功能，请查看 https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/whats-new.html["Cloud Volumes ONTAP"^]中的新增功能。
+
+
+
+[[9-18-1-p2-30-april-2026]]
+== 9.18.1 P2 (2026 年 4 月 30 日)
+
+Cloud Volumes ONTAP 9.18.1 P2 补丁现在可用于在 AWS、Azure 和 Google Cloud 中进行部署和升级。控制台将提示您将现有系统升级到此补丁版本。
+
+
+NOTE: 对于 AWS，Cloud Volumes ONTAP 9.18.1 P2 是部署和升级的标准版本。不支持 9.18.1 的任何较低版本或修补程序。
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.18.1P2["查看 P2 补丁中修复的错误列表"^] （需要登录 NetApp 支持站点）。
+
+
+
+[[9-18-1-p1-31-march-2026]]
+== 9.18.1 P1 (2026 年 3 月 31 日)
+
+Cloud Volumes ONTAP 9.18.1 P1 补丁现在可用于在 Azure 和 Google Cloud 中进行部署和升级。控制台将提示您将现有系统升级到此补丁版本。
+
+
+NOTE: 此版本无法在AWS中进行部署和升级。
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.18.1P1["查看 P1 补丁中修复的错误列表"^] （需要登录 NetApp 支持站点）。
+
+
+
+[[9-18-1-ga-10-february-2026]]
+== 9.18.1 GA (2026 年 2 月 10 日)
+
+Cloud Volumes ONTAP 9.18.1 正式发布版本现已可在 Microsoft Azure 和 Google Cloud 中部署和升级。
+
+
+NOTE: 此版本无法在Amazon Web Services (AWS)中进行部署和升级。
+
+
+
+[[upgrade-notes]]
+== 升级说明
+
+请阅读这些说明，了解有关升级到此版本的更多信息。
+
+
+
+[[how-to-upgrade]]
+=== 如何升级
+
+必须从 Console 完成 Cloud Volumes ONTAP 的升级。您不应使用 System Manager 或 CLI 升级 Cloud Volumes ONTAP。这样做会影响系统稳定性。
+
+link:http://docs.netapp.com/us-en/bluexp-cloud-volumes-ontap/task-updating-ontap-cloud.html["了解如何在 Console 通知您时进行升级"^]。
+
+
+
+[[supported-upgrade-path]]
+=== 支持的升级路径
+
+您可以从 AWS、Azure 和 Google Cloud 中的 9.17.1 P1 及更高版本修补程序升级到 Cloud Volumes ONTAP 9.18.1。控制台将提示您将符合条件的 Cloud Volumes ONTAP 系统升级到此版本。
+
+
+
+[[downtime]]
+=== 停机时间
+
+* 单节点系统的升级会使系统脱机长达 25 分钟，在此期间 I/O 会中断。
+* 升级 HA 对是无中断的，I/O 不会中断。在此无中断升级过程中，每个节点都会进行串联升级，以继续为客户端提供 I/O 服务。
+
