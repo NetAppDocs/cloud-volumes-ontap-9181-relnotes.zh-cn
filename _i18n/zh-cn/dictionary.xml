@@ -962,4 +962,8 @@
   <block id="1fff298355326f8c77bd77059a41c1a2" category="sidebar">Azure 中的限制</block>
   <block id="9a3a0c4b2afbb088e029484d4b34ba8b" category="sidebar">Google Cloud 中的限制</block>
   <block id="b67ce24b0ef9db5e8910cc39a69b1ef6" category="sidebar">云提供商集成</block>
+  <block id="504a30935281c2b032cb969fd70d6274" category="section-title">9.18.1 P3（2026年7月22日）</block>
+  <block id="f052dcc1c5054a042f1eef5b4ffda576" category="paragraph">Cloud Volumes ONTAP 9.18.1 P3 补丁现在可用于在 AWS、Azure 和 Google Cloud 中进行部署和升级。控制台将提示您将现有系统升级到此补丁版本。</block>
+  <block id="4c7cf73669136d536c96ca7317eb5ceb" category="inline-link-macro">查看 P3 补丁中修复的错误列表</block>
+  <block id="62fdf1fa94de118a81fb9f2d073962e0" category="paragraph"><block ref="d03df7418785bb7a227c8d7d9af3263b" category="inline-link-macro-rx"></block> （需要登录 NetApp 支持站点）。</block>
 </blocks>
