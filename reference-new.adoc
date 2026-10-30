@@ -20,6 +20,15 @@ summary: Cloud Volumes ONTAP 9.18.1 包括一项新的增强功能。
 
 
 
+[[9-18-1-p8-30-october-2026]]
+== 9.18.1 P8 （2026年10月30日）
+
+Cloud Volumes ONTAP 9.18.1 P8 补丁现在可用于在 AWS、Azure 和 Google Cloud 中进行部署和升级。控制台将提示您将现有系统升级到此补丁版本。
+
+link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downloads-tab/download/62632/9.18.1P8["查看 P8 补丁中修复的错误列表"^] （需要登录 NetApp 支持站点）。
+
+
+
 [[9-18-1-p3-22-july-2026]]
 == 9.18.1 P3（2026年7月22日）
 
